@@ -1,0 +1,62 @@
+@font-face {
+  font-family: Figtree-italic;
+  src: url(../blog-preview-card-main/assets/fonts/Figtree-Italic-VariableFont_wght.ttf);
+}
+@font-face {
+  font-family: Figtree-variable;
+  src: url(../blog-preview-card-main/assets/fonts/Figtree-VariableFont_wght.ttf);
+}
+body {
+  background-color: hsl(47, 88%, 63%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+
+  border-radius: 12px;
+}
+.wrapper {
+  background-color: hsl(0, 0%, 100%);
+  width: 335px;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 12px 12px 0 0;
+}
+.ha h3 {
+  background-color: hsl(47, 88%, 63%);
+  width: 100px;
+  height: 30px;
+  border-radius: 5px;
+  text-align: center;
+  font-family: Figtree-variable;
+}
+.ha h2 {
+  font-family: Figtree-variable;
+}
+.ha p {
+  font-family: Figtree-italic;
+  font-size: 20px;
+  color: hsl(0, 0%, 42%);
+}
+.ha h4 {
+  font-family: Figtree-variable;
+}
+.man strong {
+  font-family: Figtree-variable;
+}
+
+.man {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.man img {
+  width: 40px;
+}
